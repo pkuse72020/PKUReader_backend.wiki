@@ -1,5 +1,36 @@
  # API文档
 
+- [API文档](#api--)
+  * [UserManagement](#usermanagement)
+    + [token的使用方式](#token-----)
+    + [/user/signup](#-user-signup)
+    + [/user/login](#-user-login)
+    + [/user/token_test](#-user-token-test)
+  * [UserFavor](#userfavor)
+    + [/userfavor/addFavorArticle](#-userfavor-addfavorarticle)
+    + [/userfavor/getFavorArticle](#-userfavor-getfavorarticle)
+    + [/userfavor/removeFavorArticle](#-userfavor-removefavorarticle)
+    + [/userfavor/addFavorRSS](#-userfavor-addfavorrss)
+    + [/userfavor/getFavorRSS](#-userfavor-getfavorrss)
+    + [/userfavor/getFavorRSSlinks](#-userfavor-getfavorrsslinks)
+    + [/userfavor/removeFavorRSS](#-userfavor-removefavorrss)
+  * [rssdb](#rssdb)
+    + [/rssdb/getPendingMsg](#-rssdb-getpendingmsg)
+    + [/rssdb/addPendingMsg](#-rssdb-addpendingmsg)
+    + [/rssdb/approvePendingMsg](#-rssdb-approvependingmsg)
+    + [/rssdb/rejectPendingMsg](#-rssdb-rejectpendingmsg)
+    + [/rssdb/getAllRSS](#-rssdb-getallrss)
+    + [/rssdb/addKnownRSS](#-rssdb-addknownrss)
+    + [/rssdb/removeKnownRSS](#-rssdb-removeknownrss)
+  * [content](#content)
+    + [/content/getArticles](#-content-getarticles)
+    + [/content/search](#-content-search)
+    + [/content/getArticleById](#-content-getarticlebyid)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
+
+
 ## UserManagement
 此模块主要用于进行用户的登录、注册、以及token的验证工作
 
